@@ -4,5 +4,6 @@ Rescue Landing Wiki
 Index
 -----
 
-1. [[Controls details|Controls-details]]
-2. [[Potential future features|Potential-future-features]]
+1. [[Objective|Objective]]
+2. [[Controls details|Controls-details]]
+3. [[Potential future features|Potential-future-features]]
