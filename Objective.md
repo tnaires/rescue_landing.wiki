@@ -7,4 +7,4 @@ Your lander will be placed close to the entrance of each cave, and will start fa
 
 The long you hold the boost key, the fastest your lander will accelerate up. When you stop holding the boost key, your lander will still move up until the gravity cancels the boost acceleration. Be careful: if you hit the ceiling, your lander will explode!
 
-To rescue a hostage, land your ship close to it. Hostages won't walk any distance to reach your lander. In order to succeed, you need to rescue every hostage in the level: if you try to leave the cave without rescuing them all then you won't move to the next stage.
+To rescue a hostage, land your ship close to it. Keep in mind that hostages won't walk any distance to reach your lander. In order to succeed, you need to rescue every hostage in the level: if you try to leave the cave without rescuing them all then you won't move to the next stage.
