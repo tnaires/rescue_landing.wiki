@@ -1,5 +1,5 @@
-Controls details
-----------------
+Controls
+--------
 
 - Arrow up: hold this key to boost the lander up.
 - Arrow left: hold this key to move the lander left.
