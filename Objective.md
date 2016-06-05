@@ -5,7 +5,7 @@ Control your lander ship to rescue hostages that got lost within caves!
 
 Your lander will be placed close to the entrance of each cave, and will start falling immediately due to the gravity. Boost your lander to land smoothly and avoid colliding with the ground. If you hit it too fast, your lander will explode!
 
-The lander ship has three legs. When landing, keep at least two legs on the ground; the ship will explode if you try to land on a corner using only one single leg.
+The lander ship has three legs. When landing on a corner, keep at least two legs on the ground; the ship will explode if you try to land using only one single leg.
 
 The long you hold the boost key, the fastest your lander will accelerate up. When you stop holding the boost key, your lander will still move up until the gravity cancels the boost acceleration. Be careful: if you hit the ceiling, your lander will explode!
 
