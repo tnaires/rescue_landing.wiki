@@ -3,6 +3,7 @@ Potential future features
 
 - More stages
 - Title screen and game over screen
+- Background music / sound effects
 - Statistics (number of retries, number of killed hostages)
 - Limited fuel for the lander
 - Stages in different planets (therefore with different gravities)
