@@ -1,5 +1,6 @@
 Potential future features
 =========================
+**Note**: ~~strikethrough~~ items are done.
 
 - More stages
 - ~~Title screen and ending screen~~
