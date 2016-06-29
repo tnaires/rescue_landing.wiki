@@ -2,7 +2,7 @@ Potential future features
 =========================
 
 - More stages
-- Title screen and game over screen
+- ~~Title screen and ending screen~~
 - Background music / sound effects
 - Statistics (number of retries, number of killed hostages)
 - Limited fuel for the lander
