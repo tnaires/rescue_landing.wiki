@@ -6,6 +6,6 @@ Potential future features
 - ~~Title screen and ending screen~~
 - Background music / sound effects
 - Statistics (number of retries, number of killed hostages)
-- Limited fuel for the lander
+- ~~Limited fuel for the lander~~
 - Stages in different planets (therefore with different gravities)
 - Randomly generated stages, given a difficulty level
