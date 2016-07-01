@@ -10,7 +10,7 @@ Your lander will be placed close to the entrance of each cave, and will start fa
 
 The long you hold the boost key, the fastest your lander will accelerate up. When you stop holding the boost key, your lander will still move up until the gravity cancels the boost acceleration. Be careful: if you hit the ceiling, your lander will explode!
 
-Remember that fuel is limited. If you don't optimize your boosting, your fuel won't be enough to complete the stage. Boosting is not possible when your ship gets out of fuel.
+Remember that fuel is limited. If you don't optimize your boosting, your fuel won't be enough to complete the level. Boosting is not possible when your ship gets out of fuel.
 
 Landing and rescuing
 ====================
