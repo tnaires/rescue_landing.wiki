@@ -12,6 +12,15 @@ The long you hold the boost key, the fastest your lander will accelerate up. Whe
 
 Remember that fuel is limited. If you don't optimize your boosting, your fuel won't be enough to complete the level. Boosting is not possible when your ship gets out of fuel.
 
+Stages
+======
+
+Currently, there are:
+- 6 stages on the Earth
+- 4 stages on the Moon
+
+Remember, different celestial bodies have different gravities!
+
 Landing and rescuing
 ====================
 
