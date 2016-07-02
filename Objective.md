@@ -16,8 +16,9 @@ Stages
 ======
 
 Currently, there are:
-- 6 stages on the Earth
+- 6 stages on Earth
 - 4 stages on the Moon
+- 2 stages on Jupiter
 
 Remember, different celestial bodies have different gravities!
 
