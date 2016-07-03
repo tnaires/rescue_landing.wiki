@@ -1,5 +1,5 @@
-Potential future features
-=========================
+Suggestions
+===========
 
 - Background music / sound effects
 - Statistics (number of retries, number of killed hostages)
